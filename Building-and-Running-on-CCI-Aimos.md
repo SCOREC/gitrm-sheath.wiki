@@ -1,5 +1,11 @@
 The following instructions were created for the yg/wachspress branch (tested @ 551588b).
 
+## connect to AiMOS
+
+```
+ssh dcsfen02
+```
+
 ## environment 
 
 ```
