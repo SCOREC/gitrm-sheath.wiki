@@ -72,7 +72,7 @@ module load spectrum-mpi/10.4-2ycgnlq
 module load netcdf-cxx4/4.3.1-gdysz4t
 module load cuda/11.1-3vj4c72
 
-# Cyclone case with 37k mesh elements
+# run the job
 build-GPU/test/GitrmSheathWachspress_Demo 2
 ```
 
