@@ -15,8 +15,6 @@ module load cmake/3.20.0/1
 module load netcdf-cxx4/4.3.1-gdysz4t
 module load cuda/11.1-3vj4c72
 
-export root=$PWD
-
 export OMPI_CXX=$root/kokkos/bin/nvcc_wrapper
 export OMPI_CC=gcc
 ```
